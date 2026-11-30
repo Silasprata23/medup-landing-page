@@ -1,13 +1,15 @@
 import type { SVGProps } from "react";
+import "./Logo.css";
 
 const Logo = (props: SVGProps<SVGSVGElement>) => (
 	<svg
+		aria-hidden="true"
 		width="100%"
 		height="100%"
 		viewBox="0 0 234 234"
 		preserveAspectRatio="xMidYMid meet"
 		fill="none"
-		style={{ display: "block" }}
+		className="medup-logo"
 		{...props}
 	>
 		<path

@@ -1,0 +1,52 @@
+.download-section {
+	background: var(--navy);
+	color: var(--white);
+}
+
+.download-layout {
+	display: grid;
+	grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+	align-items: center;
+	gap: clamp(1.25rem, 6vw, 5rem);
+}
+
+.download-layout h2 {
+	max-width: 15ch;
+	text-wrap: wrap;
+}
+
+.download-copy {
+	display: grid;
+	justify-items: start;
+	gap: 1rem;
+	max-width: 38ch;
+}
+
+.download-copy p {
+	color: var(--sky);
+}
+
+.download-hint {
+	border-top: 1px solid rgb(214 230 237 / 44%);
+	padding-top: 1rem;
+	font-size: 0.9rem;
+}
+
+.button-light {
+	background: var(--white);
+	color: var(--navy);
+}
+
+.button-light:is(:hover, :focus-visible) {
+	background: var(--sky);
+}
+
+.button-light:focus-visible {
+	outline-color: var(--white);
+}
+
+@media (max-width: 45rem) {
+	.download-layout {
+		grid-template-columns: minmax(0, 1fr);
+	}
+}

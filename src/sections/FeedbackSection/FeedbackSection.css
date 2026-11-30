@@ -1,0 +1,26 @@
+.feedback {
+	background: var(--sky);
+}
+
+.feedback-grid {
+	display: grid;
+	grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+	align-items: end;
+	gap: clamp(1.25rem, 6vw, 5rem);
+}
+
+.feedback-copy p {
+	margin-top: 1rem;
+	max-width: 52ch;
+	color: var(--muted);
+}
+
+.feedback-hint {
+	color: var(--blue);
+}
+
+@media (max-width: 45rem) {
+	.feedback-grid {
+		grid-template-columns: minmax(0, 1fr);
+	}
+}

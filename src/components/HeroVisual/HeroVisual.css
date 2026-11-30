@@ -1,0 +1,44 @@
+.hero-visual {
+	display: grid;
+	place-items: center;
+	position: relative;
+	isolation: isolate;
+	background: var(--sky);
+	border-radius: 0.35rem;
+	overflow: hidden;
+}
+
+.hero-visual::before,
+.hero-visual::after {
+	content: "";
+	position: absolute;
+	z-index: -1;
+	background: #e7eff1;
+}
+
+.hero-visual::before {
+	width: 26%;
+	height: 73%;
+}
+
+.hero-visual::after {
+	width: 73%;
+	height: 26%;
+}
+
+.hospital-equipment {
+	display: block;
+	width: min(100%, 34rem);
+	height: auto;
+	filter: drop-shadow(0 1rem 1rem rgb(36 56 75 / 19%));
+}
+
+@media (max-width: 45rem) {
+	.hero-visual {
+		aspect-ratio: 6 / 5;
+	}
+
+	.hospital-equipment {
+		width: 82%;
+	}
+}
