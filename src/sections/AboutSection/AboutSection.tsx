@@ -10,12 +10,13 @@ export default function AboutSection() {
 					<h2 id="about-title">Sobre o MedUp</h2>
 					<p>
 						O MedUp nasceu para facilitar o acesso a informações sobre unidades
-						de saúde. O projeto reúne dados e avaliações em um só lugar para
-						que pacientes, familiares e responsáveis conheçam melhor as opções
-						de atendimento.
+						de saúde. O projeto reúne dados e avaliações em um só lugar para que
+						pacientes, familiares e responsáveis conheçam melhor as opções de
+						atendimento.
 					</p>
 					<a className="text-link" href="#funcionalidades">
-						Explore as funcionalidades <ArrowRight size={17} aria-hidden="true" />
+						Explore as funcionalidades{" "}
+						<ArrowRight size={17} aria-hidden="true" />
 					</a>
 				</div>
 				<figure className="intro-figure">
@@ -27,7 +28,9 @@ export default function AboutSection() {
 						loading="lazy"
 						decoding="async"
 					/>
-					<figcaption>Perspectiva arquitetônica de um hospital fictício.</figcaption>
+					<figcaption>
+						Perspectiva arquitetônica de um hospital fictício.
+					</figcaption>
 				</figure>
 			</div>
 		</section>

@@ -8,8 +8,10 @@ export default function HeroSection() {
 			<div className="container hero-grid">
 				<div className="hero-copy">
 					<h1 id="hero-title">
-						Sua saúde.<br />
-						<em>Sua escolha.</em><br />
+						Sua saúde.
+						<br />
+						<em>Sua escolha.</em>
+						<br />
 						Sua voz.
 					</h1>
 					<p>
